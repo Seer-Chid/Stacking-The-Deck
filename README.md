@@ -66,4 +66,4 @@ SEC XBRL Company Facts (total assets, through Dr. Olsen's Company Size notebook)
 SEC EDGAR filing headers (year-specific SIC codes, through Dr. Olsen's Historical SIC notebook)
 Data files are not stored in this repository because of their size. data/README.md lists them.
 DOI
-[Add Zenodo DOI after the v1.0 release]
+[https://doi.org/10.5281/zenodo.24566023]
